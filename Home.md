@@ -204,7 +204,24 @@ and at rest.
 • Class Diagram  
 # C Follow Up
 Changes will be made as per necessary throughout the whole development process.
-<img align="center" src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Official_seal_of_Jahangirnagar_University.png" width="150" height="150">
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  </style>
+</head>
+<body>
+
+<img src="example.jpg" alt="Example Image" class="center">
+
+</body>
+</html>
+
 
 Software Quality Assurance(SQA) course project with a theme "University Hall Management".
 
