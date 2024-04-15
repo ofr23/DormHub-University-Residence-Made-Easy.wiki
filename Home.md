@@ -207,13 +207,6 @@ Changes will be made as per necessary throughout the whole development process.
 <!DOCTYPE html>
 <html>
 <head>
-  <style>
-    .center {
-      display: block;
-      margin-left: auto;
-      margin-right: auto;
-    }
-  </style>
 </head>
 <body>
 
