@@ -217,7 +217,7 @@ Changes will be made as per necessary throughout the whole development process.
 </head>
 <body>
 
-<img src="example.jpg" alt="Example Image" class="center">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/Official_seal_of_Jahangirnagar_University.png" width="150" height="150">
 
 </body>
 </html>
